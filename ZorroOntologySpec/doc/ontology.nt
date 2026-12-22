@@ -41,8 +41,13 @@
 # 
 # https://w3id.org/ZorroOntology#inSystem
 <https://w3id.org/ZorroOntology#inSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
-<https://w3id.org/ZorroOntology#inSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ZorroOntology#Assembly> .
+<https://w3id.org/ZorroOntology#inSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ZorroOntology#SubSystem> .
 <https://w3id.org/ZorroOntology#inSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ZorroOntology#System> .
+# 
+# https://w3id.org/ZorroOntology#inSubSystem
+<https://w3id.org/ZorroOntology#inSubSystem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<https://w3id.org/ZorroOntology#inSubSystem> <http://www.w3.org/2000/01/rdf-schema#domain> <https://w3id.org/ZorroOntology#Assembly> .
+<https://w3id.org/ZorroOntology#inSubSystem> <http://www.w3.org/2000/01/rdf-schema#range> <https://w3id.org/ZorroOntology#SubSystem> .
 # 
 # https://w3id.org/ZorroOntology#involves
 <https://w3id.org/ZorroOntology#involves> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
