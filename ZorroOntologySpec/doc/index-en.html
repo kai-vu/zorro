@@ -366,13 +366,13 @@ This section provides details for each class and property defined by Zorro Ontol
     is in domain of
    </dt>
    <dd>
-    <a href="#inSubSystem" title="https://w3id.org/ZorroOntology#inSystem">in SubSystem</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#inSubSystem" title="https://w3id.org/ZorroOntology#inSubSystem">in SubSystem</a> <sup class="type-op" title="object property">op</sup>
    </dd>
    <dt>
     is in range of
    </dt>
    <dd>
-    <a href="#part Of" title="https://w3id.org/ZorroOntology#partOf">partOf</a> <sup class="type-op" title="object property">op</sup>
+    <a href="#partOf" title="https://w3id.org/ZorroOntology#partOf">partOf</a> <sup class="type-op" title="object property">op</sup>
    </dd>
   </dl>
  </div>
@@ -571,11 +571,22 @@ This section provides details for each class and property defined by Zorro Ontol
    </dd>
   </dl>
  </div>
+<div class="entity" id="SubSystem">
+  <h3>SubSystem<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#SubSystem</p>
+  <div class="comment">
+    <span class="markdown">A major structural division of a system, grouping two or more assemblies that collectively contribute to a specific aspect of the system's operation.</span>
+  </div>
+  <dl class="description">
+    <dt>has super-classes</dt>
+    <dd><a href="#Component" title="https://w3id.org/ZorroOntology#Component">Component</a></dd>
+  </dl>
+</div>
  <div class="entity" id="System">
   <h3>System<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#System</p>
   <div class="comment">
-   <span class="markdown">The complete machine or operational whole, composed of interrelated subsystems, assemblies, and parts that together fulfill its overall function.</span>
+   <span class="markdown">The complete machine or operational whole, composed of interrelated subsystems, assemblies.</span>
   </div>
   <dl class="description">
    <dt>
@@ -603,7 +614,7 @@ This section provides details for each class and property defined by Zorro Ontol
   <li><a href="#inSystem" title="https://w3id.org/ZorroOntology#inSystem"> <span>inSystem</span> </a></li>
 	 <li><a href="#inSubSystem" title="https://w3id.org/ZorroOntology#inSubSystem"> <span>inSubSystem</span> </a></li>
   <li><a href="#involves" title="https://w3id.org/ZorroOntology#involves"> <span>involves</span> </a></li>
-  <li><a href="#partOf" title="https://w3id.org/ZorroOntology#PartOf"> <span>partOf</span> </a></li>
+  <li><a href="#partOf" title="https://w3id.org/ZorroOntology#partOf"> <span>partOf</span> </a></li>
   <li><a href="#solves" title="https://w3id.org/ZorroOntology#solves"> <span>solves</span> </a></li>
 	<li><a href="#hasEffect" title="https://w3id.org/ZorroOntology#hasEffect"> <span>hasEffect</span> </a></li>
  </ul>
@@ -788,6 +799,18 @@ This section provides details for each class and property defined by Zorro Ontol
    </dl>
   </div>
  </div>
+<div class="entity" id="hasEffect">
+  <h3>hasEffect<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#hasEffect</p>
+  <div class="description">
+    <dl>
+      <dt>has domain</dt>
+      <dd><a href="#Cause" title="https://w3id.org/ZorroOntology#Cause">Cause</a></dd>
+      <dt>has range</dt>
+      <dd><a href="#Effect" title="https://w3id.org/ZorroOntology#Effect">Effect</a></dd>
+    </dl>
+  </div>
+</div>
  <div class="entity" id="solves">
   <h3>solves<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#solves</p>
