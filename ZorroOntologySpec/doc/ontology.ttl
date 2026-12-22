@@ -55,8 +55,13 @@
 
 
 ###  https://w3id.org/ZorroOntology#inSubSystem
-:inSystem rdf:type owl:ObjectProperty ;
+:inSubSystem rdf:type owl:ObjectProperty ;
           rdfs:domain :Assembly ;
+          rdfs:range :SubSystem .
+
+###  https://w3id.org/ZorroOntology#inSystem
+:inSystem rdf:type owl:ObjectProperty ;
+          rdfs:domain :SubSystem ;
           rdfs:range :System .
 
 
