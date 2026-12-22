@@ -97,8 +97,13 @@
     <!-- https://w3id.org/ZorroOntology#inSystem -->
 
 
-    <owl:ObjectProperty rdf:about="https://w3id.org/ZorroOntology#inSystem">
+    <owl:ObjectProperty rdf:about="https://w3id.org/ZorroOntology#inSubSystem">
         <rdfs:domain rdf:resource="https://w3id.org/ZorroOntology#Assembly"/>
+        <rdfs:range rdf:resource="https://w3id.org/ZorroOntology#SubSystem"/>
+    </owl:ObjectProperty>
+
+    <owl:ObjectProperty rdf:about="https://w3id.org/ZorroOntology#inSystem">
+        <rdfs:domain rdf:resource="https://w3id.org/ZorroOntology#SubSystem"/>
         <rdfs:range rdf:resource="https://w3id.org/ZorroOntology#System"/>
     </owl:ObjectProperty>
     
@@ -276,6 +281,19 @@
     <!-- https://w3id.org/ZorroOntology#SubSystem -->
 
   <owl:Class rdf:about="https://w3id.org/ZorroOntology#SubSystem">
+  <rdfs:comment>A major structural division of a system, grouping one or more assemblies that collectively contribute to a specific aspect of the system’s operation.</rdfs:comment>
+  <rdfs:subClassOf rdf:resource="https://w3id.org/ZorroOntology#Component"/>
+          <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Problem"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Cause"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Function"/>
+        <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Solution"/>
+      <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Effect"/>
+    </owl:Class>
+
+
+        <!-- https://w3id.org/ZorroOntology#System -->
+
+  <owl:Class rdf:about="https://w3id.org/ZorroOntology#System">
   <rdfs:comment>A major structural division of a system, grouping one or more assemblies that collectively contribute to a specific aspect of the system’s operation.</rdfs:comment>
   <rdfs:subClassOf rdf:resource="https://w3id.org/ZorroOntology#Component"/>
           <owl:disjointWith rdf:resource="https://w3id.org/ZorroOntology#Problem"/>
