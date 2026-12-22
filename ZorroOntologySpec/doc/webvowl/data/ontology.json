@@ -3,7 +3,7 @@
   "header" : {
     "languages" : [ "undefined" ],
     "baseIris" : [ "http://w3id.org/ZorroOntology", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema" ],
-    "iri" : "https://w3id.org/ZorroOntology#/"
+    "iri" : "https://w3id.org/ZorroOntology#"
   },
   "namespace" : [ ],
   "class" : [ {
