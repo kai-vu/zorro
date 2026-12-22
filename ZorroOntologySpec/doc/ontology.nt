@@ -152,6 +152,7 @@
 <https://w3id.org/ZorroOntology#SubSystem> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ZorroOntology#Function> .
 <https://w3id.org/ZorroOntology#SubSystem> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ZorroOntology#Solution> .
 <https://w3id.org/ZorroOntology#SubSystem> <http://www.w3.org/2002/07/owl#disjointWith> <https://w3id.org/ZorroOntology#Effect> .
+<https://w3id.org/ZorroOntology#SubSystem> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <https://w3id.org/ZorroOntology#Component> .
 # 
 # https://w3id.org/ZorroOntology#System
 <https://w3id.org/ZorroOntology#System> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
