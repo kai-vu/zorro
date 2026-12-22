@@ -34,7 +34,7 @@ zorro:System a owl:Class ;
     rdfs:subClassOf zorro:Component ;
     skos:inScheme <https://w3id.org/ZorroOntology#> .
 
-<https://w3id.org/ZorroOntology#.owl.ttl> a owl:Ontology ;
+<https://w3id.org/ZorroOntology#> a owl:Ontology ;
     rdfs:label "zorro" ;
     dcterms:title "ZORRO Ontology" ;
     skos:definition "ZORRO ontology for troubleshooting and maintenance." .
