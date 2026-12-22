@@ -136,12 +136,22 @@
   "@id" : "https://w3id.org/ZorroOntology#inSystem",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
-    "@id" : "https://w3id.org/ZorroOntology#Assembly"
+    "@id" : "https://w3id.org/ZorroOntology#SubSystem"
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/ZorroOntology#System"
   } ]
-}, {
+},
+ {
+  "@id" : "https://w3id.org/ZorroOntology#inSubSystem",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/ZorroOntology#Assembly"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/ZorroOntology#SubSystem"
+  } ]
+},{
   "@id" : "https://w3id.org/ZorroOntology#involves",
   "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
   "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
