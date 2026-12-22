@@ -117,7 +117,7 @@
            rdfs:comment "A physical unit within a cyber-physical system. It serves as the top-level concept encompassing all structural elements of a system." ;
         owl:disjointWith :Solution;
         owl:disjointWith :Function;
-        owl:disjointWith :Problem.
+        owl:disjointWith :Problem;
         owl:disjointWith :Effect;
         owl:disjointWith :Cause.
 
@@ -127,7 +127,7 @@
           rdfs:comment "The intended purpose or behavior that an assembly is designed to perform within the system. A function can be performed by one or several assemblies." ;
 owl:disjointWith :Solution;
         owl:disjointWith :Problem;
-        owl:disjointWith :Component.
+        owl:disjointWith :Component;
         owl:disjointWith :Effect;
         owl:disjointWith :Cause.
 
