@@ -54,7 +54,7 @@
              rdfs:range :Function .
 
 
-###  https://w3id.org/ZorroOntology#inSystem
+###  https://w3id.org/ZorroOntology#inSubSystem
 :inSystem rdf:type owl:ObjectProperty ;
           rdfs:domain :Assembly ;
           rdfs:range :System .
