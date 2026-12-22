@@ -123,7 +123,7 @@
 
 
     <owl:ObjectProperty rdf:about="https://w3id.org/ZorroOntology#solves">
-        <rdfs:domain rdf:resource="hhttps://w3id.org/ZorroOntology#Solution"/>
+        <rdfs:domain rdf:resource="https://w3id.org/ZorroOntology#Solution"/>
         <rdfs:range rdf:resource="https://w3id.org/ZorroOntology#Problem"/>
     </owl:ObjectProperty>
 
