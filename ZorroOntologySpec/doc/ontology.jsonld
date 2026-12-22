@@ -19,7 +19,20 @@
   "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
     "@value" : "A major structural division of a system, grouping one or more assemblies that collectively contribute to a specific aspect of the system’s operation. "
   } ]
-},
+},{
+  "@id" : "https://w3id.org/ZorroOntology#Effect",
+  "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
+  "http://www.w3.org/2002/07/owl#disjointWith" : [ {
+    "@id" : "https://w3id.org/ZorroOntology#Solution"
+  }, {
+    "@id" : "https://w3id.org/ZorroOntology#Function"
+  }, {
+    "@id" : "https://w3id.org/ZorroOntology#Component"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#comment" : [ {
+    "@value" : "The consequence or impact of a problem. Effect is also a problem."
+  } ]
+}, 
  {
   "@id" : "https://w3id.org/ZorroOntology#Cause",
   "@type" : [ "http://www.w3.org/2002/07/owl#Class" ],
@@ -150,6 +163,16 @@
   } ],
   "http://www.w3.org/2000/01/rdf-schema#range" : [ {
     "@id" : "https://w3id.org/ZorroOntology#SubSystem"
+  } ]
+},
+ {
+  "@id" : "https://w3id.org/ZorroOntology#hasEffect",
+  "@type" : [ "http://www.w3.org/2002/07/owl#ObjectProperty" ],
+  "http://www.w3.org/2000/01/rdf-schema#domain" : [ {
+    "@id" : "https://w3id.org/ZorroOntology#Cause"
+  } ],
+  "http://www.w3.org/2000/01/rdf-schema#range" : [ {
+    "@id" : "https://w3id.org/ZorroOntology#Effect"
   } ]
 },{
   "@id" : "https://w3id.org/ZorroOntology#involves",
