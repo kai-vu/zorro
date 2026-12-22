@@ -601,6 +601,7 @@ This section provides details for each class and property defined by Zorro Ontol
   <li><a href="#hasCause" title="https://w3id.org/ZorroOntology#hasCause"> <span>hasCause</span> </a></li>
   <li><a href="#hasFunction" title="https://w3id.org/ZorroOntology#hasFunction"> <span>hasFunction</span> </a></li>
   <li><a href="#inSystem" title="https://w3id.org/ZorroOntology#inSystem"> <span>inSystem</span> </a></li>
+	 <li><a href="#inSubSystem" title="https://w3id.org/ZorroOntology#inSubSystem"> <span>inSubSystem</span> </a></li>
   <li><a href="#involves" title="https://w3id.org/ZorroOntology#involves"> <span>involves</span> </a></li>
   <li><a href="#partOf" title="https://w3id.org/ZorroOntology#PartOf"> <span>partOf</span> </a></li>
   <li><a href="#solves" title="https://w3id.org/ZorroOntology#solves"> <span>solves</span> </a></li>
@@ -706,9 +707,9 @@ This section provides details for each class and property defined by Zorro Ontol
    </dl>
   </div>
  </div>
- <div class="entity" id="inSystem">
-  <h3>inSystem<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
-  <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#inSystem</p>
+ <div class="entity" id="inSubSystem">
+  <h3>inSubSystem<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#inSubSystem</p>
   <div class="description">
    <dl>
     <dt>
@@ -721,11 +722,32 @@ This section provides details for each class and property defined by Zorro Ontol
      has range
     </dt>
     <dd>
+     <a href="#SubSystem" title="https://w3id.org/ZorroOntology#SubSystem">SubSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+   </dl>
+  </div>
+ </div>
+<div class="entity" id="inSystem">
+  <h3>inSystem<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
+  <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#inSystem</p>
+  <div class="description">
+   <dl>
+    <dt>
+     has domain
+    </dt>
+    <dd>
+     <a href="#SubSystem" title="https://w3id.org/ZorroOntology#SubSystem">SubSystem</a> <sup class="type-c" title="class">c</sup>
+    </dd>
+    <dt>
+     has range
+    </dt>
+    <dd>
      <a href="#System" title="https://w3id.org/ZorroOntology#System">System</a> <sup class="type-c" title="class">c</sup>
     </dd>
    </dl>
   </div>
  </div>
+	
  <div class="entity" id="involves">
   <h3>involves<sup class="type-op" title="object property">op</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#objectproperties">Object Property ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#involves</p>
