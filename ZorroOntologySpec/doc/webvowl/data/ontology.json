@@ -174,7 +174,12 @@
   }, {
     "id" : "17",
     "type" : "owl:objectProperty"
-  }, {
+  }, 
+    {
+    "id" : "26",
+    "type" : "owl:objectProperty"
+  }, 
+    {
     "id" : "18",
     "type" : "owl:disjointWith"
   }, {
@@ -224,7 +229,7 @@
     },
     "domain" : "25",
     "attributes" : [ "object" ],
-    "id" : "5"
+    "id" : "26"
   },{
     "iri" : "https://w3id.org/ZorroOntology#/solves",
     "baseIri" : "https://w3id.org/ZorroOntology#",
