@@ -182,10 +182,13 @@
     {
     "id" : "18",
     "type" : "owl:disjointWith"
-  }, {
+  },   }, {
     "id" : "19",
     "type" : "rdfs:SubClassOf"
   }, {
+    "id" : "27",
+    "type" : "rdfs:SubClassOf"
+  }, { {
     "id" : "20",
     "type" : "owl:objectProperty"
   } ],
@@ -310,6 +313,11 @@
     "domain" : "1",
     "attributes" : [ "object", "anonymous" ],
     "id" : "19"
+  }, {
+    "range" : "2",
+    "domain" : "25",
+    "attributes" : [ "object", "anonymous" ],
+    "id" : "27"
   }, {
     "iri" : "https://w3id.org/ZorroOntology#partOf",
     "baseIri" : "https://w3id.org/ZorroOntology#",
