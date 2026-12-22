@@ -37,7 +37,7 @@
           rdfs:range :Problem .
 
 ###  https://w3id.org/ZorroOntology#hasEffect
-:failsVia rdf:type owl:ObjectProperty ;
+:hasEffect rdf:type owl:ObjectProperty ;
           rdfs:domain :Cause ;
           rdfs:range :Effect .
 
