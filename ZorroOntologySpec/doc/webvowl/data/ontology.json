@@ -2,7 +2,7 @@
   "_comment" : "Created with OWL2VOWL (version 0.3.5), http://vowl.visualdataweb.org",
   "header" : {
     "languages" : [ "undefined" ],
-    "baseIris" : [ "http://w3id.org/ZorroOntology", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema" ],
+    "baseIris" : [ "https://w3id.org/ZorroOntology", "http://www.w3.org/2000/01/rdf-schema", "http://www.w3.org/2001/XMLSchema" ],
     "iri" : "https://w3id.org/ZorroOntology#"
   },
   "namespace" : [ ],
@@ -39,7 +39,7 @@
     "type" : "owl:Class"
   } ],
   "classAttribute" : [ {
-    "iri" : "https://w3id.org/ZorroOntology#/Cause",
+    "iri" : "https://w3id.org/ZorroOntology#Cause",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -50,7 +50,7 @@
     },
     "id" : "0"
   },{
-    "iri" : "https://w3id.org/ZorroOntology#/Effect",
+    "iri" : "https://w3id.org/ZorroOntology#Effect",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -61,7 +61,7 @@
     },
     "id" : "21"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/Assembly",
+    "iri" : "https://w3id.org/ZorroOntology#Assembly",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -70,7 +70,7 @@
     "id" : "1",
     "superClasses" : [ "2" ]
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/System",
+    "iri" : "https://w3id.org/ZorroOntology#System",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -80,7 +80,7 @@
     "superClasses" : [ "2" ]
   },
     {
-    "iri" : "https://w3id.org/ZorroOntology#/SubSystem",
+    "iri" : "https://w3id.org/ZorroOntology#SubSystem",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -90,7 +90,7 @@
     "superClasses" : [ "2" ]
   },
     {
-    "iri" : "https://w3id.org/ZorroOntology#/Solution",
+    "iri" : "https://w3id.org/ZorroOntology#Solution",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -101,7 +101,7 @@
     },
     "id" : "8"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/Function",
+    "iri" : "https://w3id.org/ZorroOntology#Function",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -112,7 +112,7 @@
     },
     "id" : "4"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/Component",
+    "iri" : "https://w3id.org/ZorroOntology#Component",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -124,7 +124,7 @@
     },
     "id" : "2"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/Problem",
+    "iri" : "https://w3id.org/ZorroOntology#Problem",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -132,7 +132,7 @@
     },
     "id" : "9"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/Part",
+    "iri" : "https://w3id.org/ZorroOntology#Part",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "instances" : 0,
     "label" : {
@@ -190,7 +190,7 @@
     "type" : "owl:objectProperty"
   } ],
   "propertyAttribute" : [ {
-    "iri" : "https://w3id.org/ZorroOntology#/hasFunction",
+    "iri" : "https://w3id.org/ZorroOntology#hasFunction",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "4",
     "label" : {
@@ -200,7 +200,7 @@
     "attributes" : [ "object" ],
     "id" : "3"
   },{
-    "iri" : "https://w3id.org/ZorroOntology#/hasEffect",
+    "iri" : "https://w3id.org/ZorroOntology#hasEffect",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "21",
     "label" : {
@@ -210,7 +210,7 @@
     "attributes" : [ "object" ],
     "id" : "22"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/inSubSystem",
+    "iri" : "https://w3id.org/ZorroOntology#inSubSystem",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "25",
     "label" : {
@@ -221,7 +221,7 @@
     "id" : "5"
   },
     {
-    "iri" : "https://w3id.org/ZorroOntology#/inSystem",
+    "iri" : "https://w3id.org/ZorroOntology#inSystem",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "6",
     "label" : {
@@ -231,7 +231,7 @@
     "attributes" : [ "object" ],
     "id" : "26"
   },{
-    "iri" : "https://w3id.org/ZorroOntology#/solves",
+    "iri" : "https://w3id.org/ZorroOntology#solves",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "9",
     "label" : {
@@ -241,7 +241,7 @@
     "attributes" : [ "object" ],
     "id" : "7"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/failsVia",
+    "iri" : "https://w3id.org/ZorroOntology#failsVia",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "9",
     "label" : {
@@ -251,7 +251,7 @@
     "attributes" : [ "object" ],
     "id" : "10"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/dependsOn",
+    "iri" : "https://w3id.org/ZorroOntology#dependsOn",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "4",
     "label" : {
@@ -271,7 +271,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "13"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/involves",
+    "iri" : "https://w3id.org/ZorroOntology#involves",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "14",
     "label" : {
@@ -281,7 +281,7 @@
     "attributes" : [ "object" ],
     "id" : "15"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/defines",
+    "iri" : "https://w3id.org/ZorroOntology#defines",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "9",
     "label" : {
@@ -291,7 +291,7 @@
     "attributes" : [ "object" ],
     "id" : "16"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/hasCause",
+    "iri" : "https://w3id.org/ZorroOntology#hasCause",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "0",
     "label" : {
@@ -311,7 +311,7 @@
     "attributes" : [ "object", "anonymous" ],
     "id" : "19"
   }, {
-    "iri" : "https://w3id.org/ZorroOntology#/partOf",
+    "iri" : "https://w3id.org/ZorroOntology#partOf",
     "baseIri" : "https://w3id.org/ZorroOntology#",
     "range" : "1",
     "label" : {
