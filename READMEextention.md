@@ -10,8 +10,8 @@ https://w3id.org/ZorroOntology (registered via perma-id/w3id.org) **User intefac
 **Zenodo DOI**: https://doi.org/10.5281/zenodo.17815628 **Repository**: https://github.com/kai-vu/zorro
 
 ## News
-- We are extending the **vocabulary registry coverage** of the Zorro ontology by preparing its submission to [Linked Open Vocabularies (LOV)](https://lov.linkeddata.es)
-- We published a revised version of the logbook annotations according to aircraft maintenance expert feedback. https://doi.org/10.5281/zenodo.17815628
+- **December 2026:**We are extending the **vocabulary registry coverage** of the Zorro ontology by preparing its submission to [Linked Open Vocabularies (LOV)](https://lov.linkeddata.es)
+- **June 2026:** We published a revised version of the logbook annotations according to aircraft maintenance expert feedback. https://doi.org/10.5281/zenodo.17815628
 - We evaluated a representative subset of the logbook annotations together with an aircraft maintenance expert.
 - We updated the user interface page to include additional competency questions. https://kai-vu.github.io/zorro/query.html
 
