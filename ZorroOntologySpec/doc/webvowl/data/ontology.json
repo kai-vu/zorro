@@ -182,13 +182,13 @@
     {
     "id" : "18",
     "type" : "owl:disjointWith"
-  },   }, {
+  },  {
     "id" : "19",
     "type" : "rdfs:SubClassOf"
   }, {
     "id" : "27",
     "type" : "rdfs:SubClassOf"
-  }, { {
+  },  {
     "id" : "20",
     "type" : "owl:objectProperty"
   } ],
