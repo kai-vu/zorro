@@ -86,7 +86,7 @@ $(function(){
     <a href="https://jieyingchenchen.github.io/" target="_blank">Jieying Chen</a><br>  
     <a href="https://www.few.vu.nl/~schlobac/" target="_blank">Stefan Schlobach</a><br>
 </p>
-<dt>Contributers:</dt>
+<dt>Contributors:</dt>
 <p>The ontology is part of the project ZORRO with project number KICH1.ST02.21.003 of the research programme Key Enabling Technologies (KIC) which is (partly) financed by the Dutch Research Council (NWO).</p>
 <dt>Download serialization:</dt><dd><span><a href="ontology.jsonld" target="_blank"><img src="https://img.shields.io/badge/Format-JSON_LD-blue.svg" alt="JSON-LD" /></a> </span><span><a href="ontology.owl" target="_blank"><img src="https://img.shields.io/badge/Format-RDF/XML-blue.svg" alt="RDF/XML" /></a> </span><span><a href="ontology.nt" target="_blank"><img src="https://img.shields.io/badge/Format-N_Triples-blue.svg" alt="N-Triples" /></a> </span><span><a href="ontology.ttl" target="_blank"><img src="https://img.shields.io/badge/Format-TTL-blue.svg" alt="TTL" /></a> </span></dd>
 <dt>License:</dt>
@@ -118,7 +118,7 @@ alt="CC BY 4.0" />
 <div style="text-align: center; margin: 1.5em 0;">
   <p>
     The namespace for Zorro terms is
-    <code>https://w3id.org/ZorroOntology</code>.
+    <code>https://w3id.org/ZorroOntology#</code>.
   </p>
   <p>
     The Zorro ontology is available at
@@ -154,7 +154,7 @@ alt="CC BY 4.0" />
         <li><strong>IoT Failure Ontology (IoT-F) <a href="#ref-3">[3]</a>:</strong> Covers device-level failures specifically in IoT settings.</li>
         <li><strong>Manufacturing Quality Troubleshooting Ontology (MQTO) <a href="#ref-4">[4]</a>:</strong> Targets manufacturing quality processes.</li>
     </ul>
-    <p>Critically, neither models functional dependencies between components, which are essential for reasoning about failure propagation through a system.</p>
+    <p>Critically, none of these models functional dependencies between components, which are essential for reasoning about failure propagation through a system.</p>
 
     <!-- SUBSECTION 2: GOALS AND SCOPE -->
     <h3>Goals and Scope</h3>
@@ -328,7 +328,7 @@ This ontology has the following classes and properties.</span>
 
 <span class="markdown">
 Zorro is an ontology designed as the foundational framework for fault diagnosis in cyber-physical systems. Its development involved extensive analysis of diverse input sources to distill the most valuable knowledge, with carefully curated concepts and terminology to ensure clarity and consistency throughout. The ontology draws inspiration from IDO and IOF‑MRO: IDO—approved by the ISO TC 184/SC4 Industrial Data committee in July 2023—is notable in industrial standardization, while IOF‑MRO supports semantic interoperability in the maintenance domain through modular ontologies.
-The figure above illustrates the Zorro ontology’s design. A Component can represent a part, assembly, or subsystem, each performing a specific Function. When a component malfunctions, a Problem arises. Each problem has one or more causes and leads to a specific Effect. To address these issues, two types of Procedure are available: a Solution, which directly resolves the problem, and a Workaround, which mitigates the resulting effects. Both procedure types comprise multiple Steps, with each step involving a specific part of the system
+The figure above illustrates the Zorro ontology’s design. A Component can represent a part, assembly, subsystem, and system, each performing a specific Function. When a component malfunctions, a Problem arises. Each problem has one or more causes and leads to a specific Effect. To address these issues, two types of Procedure are available: a Solution, which directly resolves the problem, and a Workaround, which mitigates the resulting effects. 
 </span></div>
    
 
@@ -586,7 +586,7 @@ This section provides details for each class and property defined by Zorro Ontol
   <h3>System<sup class="type-c" title="class">c</sup> <span class="backlink"> back to <a href="#toc">ToC</a> or <a href="#classes">Class ToC</a> </span></h3>
   <p><strong>IRI:</strong> https://w3id.org/ZorroOntology#System</p>
   <div class="comment">
-   <span class="markdown">The complete machine or operational whole, composed of interrelated subsystems, assemblies.</span>
+   <span class="markdown">The complete machine or operational whole, composed of interrelated subsystems, assemblies, and parts.</span>
   </div>
   <dl class="description">
    <dt>
@@ -920,7 +920,5 @@ This section provides details for each class and property defined by Zorro Ontol
 The authors would like to thank <a href="http://www.essepuntato.it/">Silvio Peroni</a> for developing <a href="http://www.essepuntato.it/lode">LODE</a>, a Live OWL Documentation Environment, which is used for representing the Cross Referencing Section of this document and <a href="https://w3id.org/people/dgarijo">Daniel Garijo</a> for developing <a href="https://github.com/dgarijo/Widoco">Widoco</a>, the program used to create the template used in this documentation.</p>
 </div>
 
-
-</div>
 </body>
 </html>
