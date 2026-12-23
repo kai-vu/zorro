@@ -4,9 +4,19 @@
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
 @base <https://w3id.org/ZorroOntology#> .
 
-<https://w3id.org/ZorroOntology#> rdf:type owl:Ontology .
+<https://w3id.org/ZorroOntology#> rdf:type owl:Ontology ;
+    dcterms:title "Zorro Ontology"@en ;
+    dcterms:description "A domain-agnostic ontology for fault diagnosis in cyber-physical systems."@en ;
+    dcterms:creator "Ameneh Naghdipour", "Benno Kruit", "Jieying Chen", "Stefan Schlobach" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:issued "2025-11-17"^^xsd:date ;
+    owl:versionInfo "1.0.0" ;
+    vann:preferredNamespacePrefix "zorro" ;
+    vann:preferredNamespaceUri "https://w3id.org/ZorroOntology#" .
 
 #################################################################
 #    Object Properties
