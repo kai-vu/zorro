@@ -95,7 +95,7 @@ We acknowledge that the KG is more suitable for research on domain-specific know
 
 
 ## Citation
-If you reuse AKGAM, please cite the accompanying paper. It is currently under review at ISWC 2026 Resources Track; BibTeX will be added once the venue assigns a citation key.
+If you reuse AKGAM, please cite the accompanying paper. It is currently under review at ESWC 2027 Resources Track; BibTeX will be added once the venue assigns a citation key.
 
 ```bibtex
 ```
